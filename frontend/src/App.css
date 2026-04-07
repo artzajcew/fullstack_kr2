@@ -1,0 +1,36 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: rgb(29, 29, 30);
+}
+
+.navbar {
+  display: flex;
+  background-color: rgba(43, 43, 46, 0.95);
+  padding: 15px 30px;
+  align-items: center;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  width: 100%;
+  justify-content: center;
+}
+
+.nav-link {
+  color: rgb(252, 252, 252);
+  text-decoration: none;
+  font-size: 18px;
+  padding: 10px 20px;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+}
+
+.nav-link:hover {
+  background-color: rgba(0, 0, 255, 0.234);
+  color: white;
+}

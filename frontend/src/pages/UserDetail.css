@@ -1,0 +1,46 @@
+body {
+    background-color: rgb(29, 29, 30);
+    position: relative;
+}
+
+.user-detail-container {
+    max-width: 800px;
+    background-color: rgba(43, 43, 46, 0.8);
+    color: rgb(252, 252, 252);
+    margin: 50px auto;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 10px rgba(0,0,0,0.2);
+}
+
+h1 {
+    color: rgb(252, 252, 252);
+    margin-bottom: 20px;
+    font-size: 32px;
+}
+
+p {
+    color: rgb(252, 252, 252);
+    font-size: 18px;
+    margin-bottom: 15px;
+    line-height: 1.6;
+}
+
+button {
+    height: 35px;
+    padding: 0 20px;
+    border-radius: 15px;
+    border-color: rgba(0, 0, 255, 0.581);
+    background-color: rgba(0, 0, 255, 0.234);
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    margin-bottom: 20px;
+}
+
+button:hover {
+    transition: 0.5s;
+    border-color: rgba(17, 2, 220, 0.892);
+    background-color: rgba(225, 225, 233, 0.94);
+    color: rgb(8, 33, 172);
+}
